@@ -1,0 +1,19 @@
+# Split protocols (RQ3 compares them).
+seed: 0
+
+# Users need at least this many history events before the prediction time
+# to be evaluated. Users with fewer are counted and reported, not scored.
+min_user_history: 1
+
+s1_temporal:
+  # Cutoffs are quantiles of interaction time over the whole interaction log.
+  val_quantile: 0.90
+  test_quantile: 0.95
+
+s2_loo:
+  # Users need >= this many interactions (train + val + test) to be included.
+  min_user_interactions: 3
+
+s3_random:
+  val_frac: 0.05
+  test_frac: 0.05

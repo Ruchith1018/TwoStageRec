@@ -1,0 +1,12 @@
+# Primary category. Sizes from the original host: reviews 458 MB gz, meta 155 MB gz.
+category: Musical_Instruments
+base_url: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw
+raw_dir: data/raw
+processed_dir: data/processed/Musical_Instruments
+chunk_lines: 500000
+
+# Interaction definition (sensitivity check in Week 9):
+#   all       -> every review is an interaction
+#   pos       -> rating >= 4
+#   verified  -> verified purchases only
+interaction: all

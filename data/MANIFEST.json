@@ -1,0 +1,212 @@
+{
+  "Musical_Instruments": {
+    "raw": {
+      "reviews": {
+        "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Musical_Instruments.jsonl.gz",
+        "bytes": 458632324,
+        "sha256": "0e7bf61672d2a984b153d6999ac7321fb4b29642f05c04496f54507437bbbfee",
+        "n_records": 3017439
+      },
+      "meta": {
+        "url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Musical_Instruments.jsonl.gz",
+        "bytes": 155378934,
+        "sha256": "26a08fb09c39f9afc0982e7c101967df23a08ccdb0832657a3fe1af89e67c29d",
+        "n_records": 213593
+      }
+    },
+    "processed": {
+      "interaction_definition": "all",
+      "interactions_sha256": "fc9fc7101609e0536a31ab95c670b5e1331df871567626ae7d6753e1a349e9d9",
+      "split_config": {
+        "seed": 0,
+        "min_user_history": 1,
+        "s1_temporal": {
+          "val_quantile": 0.9,
+          "test_quantile": 0.95
+        },
+        "s2_loo": {
+          "min_user_interactions": 3
+        },
+        "s3_random": {
+          "val_frac": 0.05,
+          "test_frac": 0.05
+        }
+      }
+    },
+    "stats": {
+      "all": {
+        "build": {
+          "definition": "all",
+          "n_reviews_raw": 3017439,
+          "n_after_definition_filter": 3017439,
+          "n_duplicates_removed": 41888,
+          "n_interactions": 2975551,
+          "n_users": 1762679,
+          "n_items": 213571
+        },
+        "interactions": {
+          "n_users": 1762679,
+          "n_items": 213571,
+          "n_interactions": 2975551,
+          "density": 7.904090181671583e-06,
+          "time_min": "1999-08-26",
+          "time_max": "2023-09-12",
+          "interactions_per_user": {
+            "p50": 1.0,
+            "p90": 3.0,
+            "p99": 11.0,
+            "mean": 1.6880844441897815,
+            "max": 478
+          },
+          "interactions_per_item": {
+            "p50": 2.0,
+            "p90": 22.0,
+            "p99": 196.0,
+            "mean": 13.932373777338684,
+            "max": 8640
+          },
+          "frac_users_with_1_interaction": 0.7485435521725737,
+          "frac_users_with_ge5": 0.046744756135405255,
+          "rating_distribution": {
+            "1": 260520,
+            "2": 129732,
+            "3": 194567,
+            "4": 394945,
+            "5": 1995787
+          },
+          "frac_verified": 0.9215909927270614,
+          "interactions_per_year": {
+            "1999": 2,
+            "2000": 29,
+            "2001": 45,
+            "2002": 69,
+            "2003": 186,
+            "2004": 424,
+            "2005": 770,
+            "2006": 1197,
+            "2007": 2985,
+            "2008": 4305,
+            "2009": 7526,
+            "2010": 16775,
+            "2011": 31960,
+            "2012": 51004,
+            "2013": 115018,
+            "2014": 171581,
+            "2015": 238390,
+            "2016": 267183,
+            "2017": 257779,
+            "2018": 270039,
+            "2019": 341965,
+            "2020": 385198,
+            "2021": 384923,
+            "2022": 297079,
+            "2023": 129119
+          }
+        },
+        "metadata": {
+          "n_meta_rows": 213593,
+          "frac_items_with_meta": 1.0,
+          "frac_title": 0.9999250834617059,
+          "frac_description": 0.7150736757331285,
+          "frac_features": 0.8286003249504849,
+          "frac_price": 0.39738073052989403,
+          "frac_store": 0.9833497993641459,
+          "frac_categories": 0.9111630324341788,
+          "frac_date_first_available": 0.9466266487491279,
+          "n_items": 213571,
+          "n_stores": 26283,
+          "price_quantiles": {
+            "p10": 8.989999771118164,
+            "p50": 33.9900016784668,
+            "p90": 299.0
+          }
+        },
+        "splits": {
+          "S1": {
+            "val": {
+              "n_fit": 2677995,
+              "n_fit_users": 1602861,
+              "n_fit_items": 196097,
+              "n_candidate_users": 110287,
+              "n_users_dropped_low_history": 77637,
+              "n_targets_dropped_low_history": 93887,
+              "n_targets_dropped_unavailable": 3874,
+              "n_eval_users": 32650,
+              "n_targets": 51016,
+              "n_targets_new_item": 5954,
+              "cutoff": 1655068227233,
+              "cutoff_end": 1670880966396
+            },
+            "test": {
+              "n_fit": 2826772,
+              "n_fit_users": 1680498,
+              "n_fit_items": 205170,
+              "n_candidate_users": 112193,
+              "n_users_dropped_low_history": 82181,
+              "n_targets_dropped_low_history": 98944,
+              "n_targets_dropped_unavailable": 4043,
+              "n_eval_users": 30012,
+              "n_targets": 45792,
+              "n_targets_new_item": 5061,
+              "cutoff": 1670880966396,
+              "cutoff_end": null
+            }
+          },
+          "S2": {
+            "val": {
+              "n_fit": 2557561,
+              "n_fit_users": 1762679,
+              "n_fit_items": 200281,
+              "n_candidate_users": 208995,
+              "n_users_dropped_low_history": 0,
+              "n_targets_dropped_low_history": 0,
+              "n_targets_dropped_unavailable": 0,
+              "n_eval_users": 208995,
+              "n_targets": 208995,
+              "n_targets_new_item": 6985
+            },
+            "test": {
+              "n_fit": 2766556,
+              "n_fit_users": 1762679,
+              "n_fit_items": 206958,
+              "n_candidate_users": 208995,
+              "n_users_dropped_low_history": 0,
+              "n_targets_dropped_low_history": 0,
+              "n_targets_dropped_unavailable": 0,
+              "n_eval_users": 208995,
+              "n_targets": 208995,
+              "n_targets_new_item": 6996
+            }
+          },
+          "S3": {
+            "val": {
+              "n_fit": 2678350,
+              "n_fit_users": 1628558,
+              "n_fit_items": 205283,
+              "n_candidate_users": 137101,
+              "n_users_dropped_low_history": 67728,
+              "n_targets_dropped_low_history": 68370,
+              "n_targets_dropped_unavailable": 0,
+              "n_eval_users": 69373,
+              "n_targets": 80207,
+              "n_targets_new_item": 2636
+            },
+            "test": {
+              "n_fit": 2826927,
+              "n_fit_users": 1696286,
+              "n_fit_items": 209550,
+              "n_candidate_users": 137136,
+              "n_users_dropped_low_history": 66393,
+              "n_targets_dropped_low_history": 66970,
+              "n_targets_dropped_unavailable": 0,
+              "n_eval_users": 70743,
+              "n_targets": 81654,
+              "n_targets_new_item": 2489
+            }
+          }
+        },
+        "leakage_checks": "passed"
+      }
+    }
+  }
+}
